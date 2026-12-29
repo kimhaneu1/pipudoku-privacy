@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="삐약도쿠의 게임 저장, 광고, 결제 및 개인정보 문의 안내. How Pipudoku handles saved games, ads, purchases and privacy requests.">
+<title>삐약도쿠 개인정보처리방침 · Pipudoku Privacy Policy</title>
+<style>
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: #3b302a;
+  background: #fffdf6;
+  line-height: 1.75;
+  font-size: 100%;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box; }
+body { margin: 0; border-top: 5px solid #f6be33; }
+main { width: min(47rem, 100%); margin-inline: auto; padding-inline: clamp(1.15rem, 5vw, 2.5rem); }
+article { padding-block: 1.7rem 2.75rem; overflow-wrap: anywhere; }
+article:lang(ko) { word-break: keep-all; }
+#en { display: none; }
+#en:target { display: block; }
+#en:target + #ko { display: none; }
+a { color: #166753; text-decoration-thickness: .08em; text-underline-offset: .22em; }
+a:hover { color: #89421b; }
+a:focus-visible { outline: 3px solid #166753; outline-offset: 4px; border-radius: .2rem; }
+header, .brand, nav, footer { display: flex; align-items: center; }
+header, footer { justify-content: space-between; gap: .65rem; flex-wrap: wrap; }
+.brand { font-weight: 850; font-size: 1.25rem; gap: .5rem; letter-spacing: -.03em; }
+svg { width: 2.65rem; height: 2.65rem; flex: none; }
+nav { background: #f1eee1; border-radius: 2rem; padding: .24rem; gap: .18rem; }
+nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 2.55rem;
+        padding-inline: .9rem; font-size: .9rem; font-weight: 700; text-decoration: none; border-radius: 2rem; }
+nav a[aria-current] { background: #225f50; color: white; }
+h1, h2, h3, p, ul { margin: 0; }
+h1 { margin-top: clamp(2.3rem, 6vw, 3.75rem); font-size: clamp(1.95rem, 5.6vw, 2.95rem);
+     line-height: 1.22; letter-spacing: -.045em; text-wrap: balance; }
+.date { color: #6b5a4c; margin-top: .65rem; font-size: .95rem; }
+.intro { margin: 1.65rem 0 .5rem; padding: 1.25rem 1.45rem; border-radius: 1.2rem;
+         background: #fff0bf; border: 1px solid #f6e1a6; }
+.intro strong { display: block; font-size: 1.16rem; line-height: 1.5; margin-bottom: .36rem; }
+section { padding-block: 1.75rem; border-bottom: 1px solid #e6e1d3; }
+h2 { font-size: 1.33rem; line-height: 1.45; letter-spacing: -.025em; margin-bottom: .7rem; }
+h3 { font-size: 1rem; margin-top: 1.15rem; color: #245844; }
+p + p, ul + p, p + ul { margin-top: .75rem; }
+ul { padding-left: 1.3rem; }
+li + li { margin-top: .5rem; }
+li::marker { color: #986121; }
+.mail { font-weight: 650; }
+footer { margin-top: 1.6rem; color: #665847; font-size: .9rem; }
+code { font-family: ui-monospace, monospace; font-size: .85rem; }
+@media (max-width: 370px) {
+  nav a { padding-inline: .7rem; }
+  .brand { font-size: 1.05rem; }
+  .intro { padding: 1rem; }
+}
+@media print {
+  body { background: #fff; border: none; }
+  main { width: 100%; padding: 0; }
+  nav { display: none; }
+  #en, #ko, #en:target + #ko { display: block; }
+  #ko { break-before: page; }
+  h2, h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+}
+</style>
+</head>
+<body>
+<main>
+<article id="en" lang="en">
+<header>
+<div class="brand"><svg viewBox="0 0 52 52" fill="none" aria-hidden="true">
+  <path d="M12 43c-6-3-9-11-7-18C7 16 13 11 21 10c-2-3-2-6 0-7 2-1 5 2 6 5 2-4 5-5 7-3 1 2 0 4-2 6 8 2 14 9 15 17 2 10-6 19-20 19-6 0-11-1-15-4Z" fill="#ffda52" stroke="#543827" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M8 35c6 4 11 6 18 6 9 0 15-3 20-8" stroke="#ffbd40" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M16 24v1m20-1v1" stroke="#462e22" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M21 29q5-4 10 0-5 7-10 0Z" fill="#f99646" stroke="#543827" stroke-width="1.7"/>
+  <path d="M10 31h4m24 0h4" stroke="#fb9773" stroke-width="4" stroke-linecap="round"/>
+</svg><span>Pipudoku</span></div>
+<nav aria-label="Language">
+  <a href="#ko" lang="ko" hreflang="ko">한국어</a>
+  <a href="#en" lang="en" hreflang="en" aria-current="page">English</a>
+</nav>
+</header>
+<h1>Pipudoku Privacy Policy</h1>
+<p class="date">Effective <time datetime="2026-12-29">December 29, 2026</time></p>
+<div class="intro">
+  <strong>You can play offline without signing up.</strong>
+  Your puzzle progress stays on this device. The offline-only version has no ads or purchases and sends no information over the internet. This policy also explains how Google services process information in Android versions that support ads and purchases.
+</div>
+<section>
+  <h2>What stays on your device</h2>
+  <p>To let you pick up where you left off, Pipudoku saves your current puzzle, hatched chicks, X marks, hearts, hints used, completed stages and rewards in the app’s own storage. It also saves your choice of chick and preferences for sound, color symbols, automatic marks and motion. The app reads the device’s language settings to choose a display language.</p>
+  <p>Pipudoku has no game accounts or server for syncing your progress. You do not need to enter a name or date of birth to play. The app does not request access to your camera, microphone, contacts or device location.</p>
+</section>
+<section>
+  <h2>Advertising and children’s privacy</h2>
+  <p>In versions that support ads, a full-screen ad may appear when you move on after a puzzle or try again. If you run out of hearts, you can choose to finish watching a rewarded ad to continue with two hearts once per attempt. In the offline-only version or after purchasing ad removal, the same extra chance is available without an ad. You can always start the puzzle over without watching a rewarded ad.</p>
+  <p>Pipudoku applies child-directed settings to all players, limits ad content to a G rating and turns off personalized ads. It also excludes the Android advertising ID permission. Google services may still receive information.</p>
+  <h3>What Google may process</h3>
+  <p>Google AdMob’s mobile ads software may automatically collect and share the following information for advertising, analytics and fraud prevention. The information involved depends on your device and service settings.</p>
+  <ul>
+    <li>Your IP address and an approximate location inferred from it</li>
+    <li>Interactions such as app launches, taps, ad impressions and video views</li>
+    <li>Diagnostics such as crashes, startup time, periods of unresponsiveness and power use</li>
+    <li>Device identifiers such as the App Set ID and, where applicable, account-related identifiers</li>
+  </ul>
+  <p>The app may communicate with Google before any ad appears or while preparing test ads. Google uses TLS to encrypt data sent by its mobile ads software. See <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=en">Google’s mobile ads data disclosure</a>.</p>
+  <h3>Privacy choices</h3>
+  <p>In versions with this feature, Google’s User Messaging Platform (UMP) checks at startup whether a privacy message is required. This involves sending a request to Google and may store your privacy choices on your device. Pipudoku treats all players as under the age of consent, so UMP does not ask them for consent. If a privacy options entry appears in Settings, you can use it to review or change the choices available to you.</p>
+</section>
+<section>
+  <h2>Buying and restoring ad removal</h2>
+  <p>In versions with purchases enabled, ad removal is a one-time purchase. Google Play processes the payment. The app does not receive your card number or payment password.</p>
+  <p>To process or restore a purchase, the app receives and checks product and price details, purchase status, a purchase token and transaction signature information from Google Play. It sends the token to Google Play to acknowledge the purchase. The app stores your ad removal status on your device and may refresh it when you start or return to the app. Even after ad removal, the app may connect to Google to check purchases or manage privacy settings.</p>
+</section>
+<section>
+  <h2>Retention and deletion</h2>
+  <p>Your saved game and preferences remain on your device until replaced or deleted. When ads are available, the app also saves the time of the last ad to space ads apart.</p>
+  <p>To remove local progress and preferences, go to <strong>Android Settings → Apps → Pipudoku → Storage → Clear data</strong> or uninstall the app. The labels may vary by device. The app cannot restore deleted game progress.</p>
+  <p>Clearing this data does not erase your Google Play order history or trigger a refund. In versions that support purchases, you can restore a valid ad removal purchase with the same Google Play account. See Google Play’s guidance on <a href="https://support.google.com/googleplay/answer/2850369?hl=en">order history</a> and <a href="https://support.google.com/googleplay/answer/2479637?hl=en">refunds</a>.</p>
+  <p>Google may process information on servers outside your country. Retention and deletion depend on the information and the purpose of processing. See <a href="https://policies.google.com/privacy?hl=en">Google’s Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses information from apps</a> and <a href="https://policies.google.com/technologies/retention?hl=en">how Google retains data</a>.</p>
+</section>
+<section>
+  <h2>Privacy requests and contact</h2>
+  <p>Players, parents and guardians can contact the Pipudoku operator at the address below to request access, correction, deletion or a restriction on processing. Children should ask a parent or guardian for help.</p>
+  <p class="mail"><a href="mailto:haneuldaramji.support@gmail.com">haneuldaramji.support@gmail.com</a></p>
+  <p>When you contact us, we receive your email address, message and any attachments you choose to send through Gmail. We use them to reply and resolve your request. Please leave out children’s names or photos, passwords, purchase tokens and payment details.</p>
+  <p>We keep support messages only as long as needed to respond and follow up, then delete them. If the law requires retention, we keep only the required information for the required period.</p>
+  <p>If our practices change, we will update this page and its date.</p>
+</section>
+<footer><span>삐약도쿠 · Pipudoku</span><code>dev.aster.mobile.ppiyak</code></footer>
+</article>
+<article id="ko" lang="ko">
+<header>
+<div class="brand"><svg viewBox="0 0 52 52" fill="none" aria-hidden="true">
+  <path d="M12 43c-6-3-9-11-7-18C7 16 13 11 21 10c-2-3-2-6 0-7 2-1 5 2 6 5 2-4 5-5 7-3 1 2 0 4-2 6 8 2 14 9 15 17 2 10-6 19-20 19-6 0-11-1-15-4Z" fill="#ffda52" stroke="#543827" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M8 35c6 4 11 6 18 6 9 0 15-3 20-8" stroke="#ffbd40" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M16 24v1m20-1v1" stroke="#462e22" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M21 29q5-4 10 0-5 7-10 0Z" fill="#f99646" stroke="#543827" stroke-width="1.7"/>
+  <path d="M10 31h4m24 0h4" stroke="#fb9773" stroke-width="4" stroke-linecap="round"/>
+</svg><span>삐약도쿠</span></div>
+<nav aria-label="언어">
+  <a href="#ko" lang="ko" hreflang="ko" aria-current="page">한국어</a>
+  <a href="#en" lang="en" hreflang="en">English</a>
+</nav>
+</header>
+<h1>삐약도쿠 개인정보처리방침</h1>
+<p class="date">제정일 <time datetime="2026-12-29">2026년 12월 29일</time></p>
+<div class="intro">
+  <strong>퍼즐은 가입 없이 오프라인으로 풀 수 있어요.</strong>
+  게임 진행 기록은 이 기기에 저장합니다. 오프라인 전용 버전에는 광고와 결제 기능이 없으며 앱에서 인터넷으로 정보를 보내지 않습니다. 광고와 구매를 지원하는 Android 버전의 Google 서비스 처리 내용은 아래에서 설명합니다.
+</div>
+<section>
+  <h2>기기에 저장되는 정보</h2>
+  <p>삐약도쿠는 이어서 플레이할 수 있도록 진행 중인 판, 부화한 병아리와 X 표시, 하트, 힌트 사용 기록, 완료한 스테이지와 보상을 앱 전용 공간에 저장합니다. 선택한 병아리와 소리, 색 구역 기호, 자동 표시, 움직임 설정도 여기에 남습니다. 앱은 기기의 언어 설정을 읽어 화면에 표시할 언어를 고릅니다.</p>
+  <p>삐약도쿠는 자체 회원 계정이나 게임 진행 기록을 동기화하는 서버를 운영하지 않습니다. 게임을 하기 위해 이름이나 생년월일을 입력할 필요가 없으며 앱은 카메라, 마이크, 연락처 또는 위치 권한을 요청하지 않습니다.</p>
+</section>
+<section>
+  <h2>광고와 어린이 보호</h2>
+  <p>광고가 지원되는 버전에서는 판을 마치고 이동하거나 다시 도전할 때 전면 광고가 나올 수 있습니다. 하트를 다 쓴 뒤 보상형 광고를 선택하고 시청을 완료하면 한 판에 한 번 하트 두 개로 이어갈 수 있습니다. 오프라인 전용 버전이나 광고를 제거한 경우에는 광고 없이 같은 기회가 주어집니다. 보상형 광고를 보지 않아도 처음부터 다시 도전할 수 있습니다.</p>
+  <p>삐약도쿠는 모든 이용자에게 아동 보호 설정을 적용하고, 광고 콘텐츠 상한을 G로 지정하며, 맞춤 광고를 끕니다. Android 광고 ID 권한도 제외합니다. 이 설정은 Google 서비스에 전달되는 모든 정보를 차단하지는 않습니다.</p>
+  <h3>Google이 처리할 수 있는 정보</h3>
+  <p>Google AdMob의 모바일 광고 소프트웨어는 광고 제공, 이용 분석과 부정행위 방지를 위해 다음 정보를 자동으로 수집하고 공유할 수 있습니다. 실제 항목은 기기와 서비스 설정에 따라 달라집니다.</p>
+  <ul>
+    <li>IP 주소와 이를 바탕으로 추정할 수 있는 대략적인 지역</li>
+    <li>앱 실행, 터치, 광고 표시나 동영상 시청과 같은 상호작용</li>
+    <li>오류, 앱 실행 시간, 응답 지연, 전력 사용 등 진단 정보</li>
+    <li>앱 세트 ID 등 기기 식별자와 해당되는 경우 계정 관련 식별자</li>
+  </ul>
+  <p>광고가 실제로 나타나기 전이나 테스트 광고를 준비할 때도 Google과 통신할 수 있습니다. Google은 광고 소프트웨어의 데이터 전송에 TLS 암호화를 사용합니다. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=ko">Google의 광고 데이터 안내</a>에서 자세한 내용을 볼 수 있습니다.</p>
+  <h3>개인정보 선택</h3>
+  <p>해당 기능을 사용하는 버전에서는 시작할 때 Google 사용자 메시지 플랫폼(UMP)이 개인정보 안내가 필요한지 확인합니다. 이를 위해 Google에 요청을 보내고 기기에 개인정보 선택 상태를 저장할 수 있습니다. 모든 이용자를 동의 가능 연령 미만으로 설정하여 UMP가 동의를 요청하지 않도록 합니다. 설정에 개인정보 선택 항목이 표시되는 경우 그곳에서 제공되는 선택지를 확인하거나 바꿀 수 있습니다.</p>
+</section>
+<section>
+  <h2>광고 제거 구매와 복원</h2>
+  <p>구매 기능을 지원하는 버전에서 광고 제거는 한 번만 결제하는 상품입니다. Google Play가 결제를 처리하며, 앱은 카드 번호나 결제 비밀번호를 받지 않습니다.</p>
+  <p>구매와 복원을 위해 앱은 Google Play에서 상품과 가격, 구매 상태, 구매 토큰 및 거래 서명 정보를 받아 확인합니다. 거래를 승인할 때 토큰을 Google Play로 보냅니다. 앱은 광고 제거 여부를 기기에 저장하고, 시작하거나 다시 열 때 구매 상태를 갱신할 수 있습니다. 광고 제거 후에도 구매 확인이나 개인정보 설정을 위한 통신이 있을 수 있습니다.</p>
+</section>
+<section>
+  <h2>보관과 삭제</h2>
+  <p>기기의 게임 기록과 설정은 새 기록으로 바뀌거나 삭제할 때까지 남습니다. 광고가 제공되는 경우 광고 간격을 조절하기 위해 마지막 표시 시각도 저장합니다.</p>
+  <p><strong>Android 설정에서 앱 → 삐약도쿠 → 저장공간 → 데이터 삭제</strong>를 선택하거나 앱을 제거하면 기기에 저장된 진행 기록과 설정을 지울 수 있습니다. 메뉴 이름은 기기에 따라 다릅니다. 게임 진행 기록은 삭제 후 앱에서 복원할 수 없습니다.</p>
+  <p>이 작업으로 Google Play의 주문 내역이 삭제되거나 환불되지는 않습니다. 구매 기능을 제공하는 버전에서는 같은 Google Play 계정으로 유효한 광고 제거 구매를 복원할 수 있습니다. <a href="https://support.google.com/googleplay/answer/2850369?hl=ko">주문 내역</a>과 <a href="https://support.google.com/googleplay/answer/2479637?hl=ko">환불 안내</a>는 Google Play에서 확인하세요.</p>
+  <p>Google이 처리하는 정보는 거주 국가 밖의 서버에서 처리될 수 있습니다. 보관 기간과 삭제 방법은 정보와 목적에 따라 다릅니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=ko">앱에서 수신하는 정보</a>, <a href="https://policies.google.com/technologies/retention?hl=ko">Google의 보관 기준</a>을 참고하세요.</p>
+</section>
+<section>
+  <h2>개인정보 문의와 권리 행사</h2>
+  <p>이용자와 보호자는 아래 주소로 삐약도쿠 운영자에게 정보의 열람, 정정, 삭제 또는 처리 제한을 요청할 수 있습니다. 어린이는 보호자의 도움을 받아 주세요.</p>
+  <p class="mail"><a href="mailto:haneuldaramji.support@gmail.com">haneuldaramji.support@gmail.com</a></p>
+  <p>문의하면 보낸 사람의 이메일 주소, 문의 내용, 직접 첨부한 자료를 Gmail로 받아 답변과 문제 해결에 사용합니다. 자녀의 실명이나 사진, 비밀번호, 구매 토큰, 결제수단 정보는 보내지 마세요.</p>
+  <p>문의 자료는 답변과 후속 처리에 필요한 동안만 보관하고 필요가 끝나면 삭제합니다. 법령에 따라 보존해야 하는 경우에는 해당 정보만 필요한 기간 동안 보관합니다.</p>
+  <p>처리 방식이 바뀌면 이 페이지의 내용과 날짜를 갱신합니다.</p>
+</section>
+<footer><span>삐약도쿠 · Pipudoku</span><code>dev.aster.mobile.ppiyak</code></footer>
+</article>
+</main>
+</body>
+</html>
