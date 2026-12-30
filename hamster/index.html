@@ -79,8 +79,8 @@ code { font-size: .85rem; }
 </div>
 <section>
   <h2>Age selection and children’s privacy</h2>
-  <p>Each time you start the app, you can choose an age range or skip the question. Your selection determines whether the game can offer ads for that session. The game does not save your age range or send it to a server. Selecting an age range does not grant consent to advertising or purchases.</p>
-  <p>If you skip or dismiss the age question, the app does not start Google Mobile Ads or Google’s privacy messaging service during that session. If someone else will play, fully close the game and reopen it. Google Play can still check purchases and restore ad removal.</p>
+  <p>When you first open the game, you can choose an age range or skip the question. The game only remembers whether you are under 18 or 18 and over. It stores this result in private app storage on this device, excluded from automatic backups. It does not store your precise age range or send that range to a server. Choosing an age range does not authorize a purchase or give consent to ads.</p>
+  <p>If you skip or dismiss the initial question, the game uses the same ad protections as for players under 18. It asks again the next time you start the app. In Settings you can choose a different age range or skip to clear the saved result. After ad services have started, changing between adult and protected settings pauses ads until the app restarts in a new process. Your progress and purchases stay intact.</p>
 </section>
 <section>
   <h2>What stays on your device</h2>
@@ -89,7 +89,7 @@ code { font-size: .85rem; }
 </section>
 <section>
   <h2>Privacy choices and advertising</h2>
-  <p><strong>Under 18</strong> A single banner may appear in a dedicated area on the home screen. It disappears when you leave that screen. There are no full-screen ads for this group. The app signals to Google that a child-protected request is needed. It checks that no consent or privacy options form is required and ads are allowed before requesting the banner. It applies child-directed treatment to ad requests to prevent transmission of the Android advertising ID. See <a href="https://support.google.com/admob/answer/6219315?hl=en">age-restricted ad treatment</a>.</p>
+  <p><strong>Under 18 or age not selected</strong> A single banner may appear in a dedicated area on the home screen. It disappears when you leave that screen. There are no full-screen ads for this group. The app signals to Google that a child-protected request is needed. It checks that no consent or privacy options form is required and ads are allowed before requesting the banner. It applies child-directed treatment to ad requests to prevent transmission of the Android advertising ID. See <a href="https://support.google.com/admob/answer/6219315?hl=en">age-restricted ad treatment</a>.</p>
   <p>If you select an age range of 18 or older, Google’s User Messaging Platform (UMP) sends a request to Google to check which privacy notices or consent forms apply in your region and circumstances. Choices may be stored on the device. If a privacy options entry appears in the game settings, you can review or change the available choices there. See <a href="https://developers.google.com/admob/android/privacy?hl=en">Google’s UMP guide</a>.</p>
   <p>The game does not request ads if the privacy check fails or UMP does not permit requests. Personalized ads are disabled and the maximum ad content rating is G.</p>
   <p>For adults, after you complete a new puzzle, an interstitial may appear when you continue to the next one. Hints never require an ad or payment. Using a hint affects the hint-free star for that attempt.</p>
@@ -157,8 +157,8 @@ code { font-size: .85rem; }
 </div>
 <section>
   <h2>연령 선택과 어린이 보호</h2>
-  <p>앱을 새로 시작할 때 연령대를 선택하거나 건너뛸 수 있습니다. 선택 결과는 이번 실행 중 광고를 제공할 수 있는지 판단할 때만 사용합니다. 게임은 선택한 연령대를 저장하거나 서버에 보내지 않습니다. 연령대를 선택해도 광고나 결제에 동의한 것으로 처리하지 않습니다.</p>
-  <p>연령대 선택을 건너뛰거나 창을 닫으면 이번 실행 중 Google 광고와 개인정보 선택 안내 서비스를 시작하지 않습니다. 이용자가 바뀌면 게임을 완전히 종료한 후 다시 열어 주세요. Google Play의 구매 확인과 광고 제거 복원은 계속 가능합니다.</p>
+  <p>게임을 처음 열 때 연령대를 선택하거나 건너뛸 수 있습니다. 만 18세 미만인지 만 18세 이상인지에 해당하는 결과만 자동 백업에서 제외된 기기 내 앱 전용 공간에 저장합니다. 선택한 세부 연령대는 저장하거나 서버에 보내지 않습니다. 연령대를 선택해도 광고나 구매에 동의한 것으로 처리하지 않습니다.</p>
+  <p>처음 질문을 건너뛰거나 창을 닫으면 만 18세 미만과 같은 광고 보호 설정을 적용하고 다음 실행에서 다시 묻습니다. 설정에서 연령대를 다시 선택하거나 건너뛰어 기록을 지울 수 있습니다. 광고 서비스를 시작한 뒤 성인과 보호 대상 사이에서 선택이 달라지면 앱이 새 프로세스로 다시 시작될 때까지 광고를 중단합니다. 게임 진행 기록과 구매 내역은 유지됩니다.</p>
 </section>
 <section>
   <h2>기기에 저장하는 정보</h2>
@@ -167,7 +167,7 @@ code { font-size: .85rem; }
 </section>
 <section>
   <h2>개인정보 선택과 광고</h2>
-  <p><strong>만 18세 미만</strong> 홈 화면의 별도 공간에 배너 한 개가 표시될 수 있습니다. 홈을 떠나면 배너가 사라지며 전면 광고는 표시하지 않습니다. Google에 아동 보호 신호를 보내고, 동의 화면과 개인정보 선택 화면이 모두 필요 없고 광고 요청이 허용된 경우에만 배너를 요청합니다. 광고 요청에 Android 광고 ID가 전송되지 않도록 <a href="https://support.google.com/admob/answer/6219315?hl=ko">아동 보호 설정</a>을 적용합니다.</p>
+  <p><strong>만 18세 미만 또는 연령대 미선택</strong> 홈 화면의 별도 공간에 배너 한 개가 표시될 수 있습니다. 홈을 떠나면 배너가 사라지며 전면 광고는 표시하지 않습니다. Google에 아동 보호 신호를 보내고, 동의 화면과 개인정보 선택 화면이 모두 필요 없고 광고 요청이 허용된 경우에만 배너를 요청합니다. 광고 요청에 Android 광고 ID가 전송되지 않도록 <a href="https://support.google.com/admob/answer/6219315?hl=ko">아동 보호 설정</a>을 적용합니다.</p>
   <p>만 18세 이상을 선택하면 Google 사용자 메시지 플랫폼(UMP)이 Google에 요청을 보내 지역과 설정에 따라 안내나 동의 화면이 필요한지 확인합니다. 선택 내용은 기기에 남을 수 있습니다. 게임 설정에 개인정보 선택 항목이 표시되면 제공되는 선택을 다시 확인하거나 변경할 수 있습니다. <a href="https://developers.google.com/admob/android/privacy?hl=ko">Google의 개인정보 선택 안내</a>를 참고하세요.</p>
   <p>개인정보 확인에 실패하거나 UMP가 광고 요청을 허용하지 않으면 광고를 요청하지 않습니다. 맞춤 광고를 끄고 광고 콘텐츠 등급 상한을 G로 제한합니다.</p>
   <p>성인은 처음으로 푼 판에서 다음 판으로 넘어갈 때 전면 광고가 나올 수 있습니다. 힌트 이용에는 광고 시청이나 결제가 필요하지 않습니다. 힌트를 쓰면 이번 도전에서 ‘힌트 없이’ 별을 받을 수 없습니다.</p>
